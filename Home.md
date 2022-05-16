@@ -1,4 +1,5 @@
-# Welcome to the Parth- wiki!
+# Group D1
+## Team member Details:
 | SI.No.|Name of the student|Address|Hobbies|Photo|
 |-------|-------------------|-------|-------|-----|
 |1.     | Parth kashyap.    |Faridabad,Haryana.|Playing BGMI,Watching Cricket and movies.|![cb654824-8716-49a7-bae7-7b6087f30070](https://user-images.githubusercontent.com/105409609/168486234-34c53f2c-65d0-4315-a0fc-c5730f943dbd.jpg)
